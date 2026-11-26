@@ -1,0 +1,15 @@
+langchain
+langchain-openai
+langchain-google-genai
+langchain-ollama
+python-dotenv
+langchain-community
+langchain-core
+streamlit
+langchain-groq
+pypdf
+faiss-cpu
+chromadb
+langchain-classic
+langchain-text-splitters
+
